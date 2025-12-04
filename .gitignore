@@ -1,0 +1,18 @@
+# Ignore virtual environments
+mp-env/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Ignore dataset
+Data/
